@@ -105,6 +105,8 @@ jobs:
     needs: plan
     if: needs.plan.outputs.publish == 'true'
     runs-on: ubuntu-latest
+    # Pin the job to the npm environment so npm's trusted publisher can require it (ENG-642).
+    environment: npm
     timeout-minutes: 20
     permissions:
       contents: read
