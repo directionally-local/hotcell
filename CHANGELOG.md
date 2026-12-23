@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.41](https://github.com/directionally-local/hotcell/compare/v0.1.40...v0.1.41) (2026-12-23)
+
+
+### Fixes
+
+* **security:** require Node 26.15.1 in engines and runtime advisory (ENG-761) ([#79](https://github.com/directionally-local/hotcell/issues/79)) ([4fe1f6b](https://github.com/directionally-local/hotcell/commit/4fe1f6b7b98dade91a73000a0f86e5de1f692553))
+
 ## [0.1.40](https://github.com/directionally-local/hotcell/compare/v0.1.39...v0.1.40) (2026-11-13)
 
 
